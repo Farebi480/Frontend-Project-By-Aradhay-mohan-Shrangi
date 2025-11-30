@@ -1,0 +1,50 @@
+]<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Dev Quiz MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="quiz-container">
+        <div id="landing-page">
+            <h1>Web Development Quiz</h1>
+            <div id="guidelines">
+                <h2>Quiz Guidelines</h2>
+                <ul>
+                    <li>The quiz consists of **15 random questions**.</li>
+                    <li>Each question has 4 options; select only one answer.</li>
+                    <li>Your score will be shown at the end.</li>
+                    <li>No time limit, but try to be quick!</li>
+                </ul>
+            </div>
+            <button id="start-quiz-btn" disabled>Start Quiz (Loading Questions...)</button>
+        </div>
+
+        <div id="quiz-page" style="display:none;">
+            <div id="progress-bar-container">
+                <div id="progress-bar-text">Question 1 of 15</div>
+                <div id="progress-bar-fill"></div>
+            </div>
+
+            <h2 id="question-text">Question Placeholder</h2>
+            
+            <form id="options-form">
+                </form>
+
+            <button id="next-question-btn" disabled>Next Question</button>
+        </div>
+
+        <div id="results-page" style="display:none;">
+            <h1>Quiz Complete!</h1>
+            <p id="final-score">Your Score: 0 / 15</p>
+            <h2 id="custom-message"></h2>
+            <button onclick="window.location.reload()">Start Again</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

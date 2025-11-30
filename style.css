@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#quiz-container {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+/* --- Landing & Results Page Styles --- */
+#landing-page, #results-page {
+    text-align: center;
+}
+
+#guidelines {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 4px;
+    text-align: left;
+}
+
+#landing-page button, #results-page button {
+    padding: 10px 20px;
+    font-size: 1.1em;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#landing-page button:hover, #results-page button:hover {
+    background-color: #0056b3;
+}
+
+/* --- Quiz Page Styles --- */
+
+#options-form label {
+    display: block;
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid #eee;
+    transition: background-color 0.2s;
+}
+
+#options-form label:hover {
+    background: #e9e9e9;
+}
+
+#options-form input[type="radio"] {
+    margin-right: 10px;
+}
+
+#next-question-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    margin-top: 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#next-question-btn:disabled {
+    background-color: #90ee90;
+    cursor: not-allowed;
+}
+
+/* --- Progress Bar Styles --- */
+#progress-bar-container {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#progress-bar-fill {
+    height: 20px;
+    width: 0%;
+    background-color: #007bff;
+    transition: width 0.4s ease-in-out;
+}
+
+#progress-bar-text {
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+    color: #333;
+    position: absolute;
+    width: inherit;
+    z-index: 10;
+}
